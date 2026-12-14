@@ -1,4 +1,4 @@
-## Hola, soy Stiven Vargas 👋
+## Hola, soy Brayan Vargas 👋
 
 Aprendiz de **Análisis y Desarrollo de Software** del SENA. Me enfoco en desarrollo web: frontend con HTML, CSS y JavaScript, y backend con PHP y bases de datos SQL.
 
@@ -18,8 +18,6 @@ Actualmente busco una empresa para realizar mi contrato de aprendizaje.
 ### Proyectos
 
 - [**Walk-Pet**](https://github.com/TU-USUARIO/walk-pet) — Plataforma web que conecta dueños de mascotas con paseadores verificados. Login y registro reales con PHP y MySQL (XAMPP). Proyecto formativo del SENA, desarrollado en equipo.
-- [**Nombre de otro proyecto**](https://github.com/TU-USUARIO/otro-repo) — Descripción corta de una línea.
-- [**Nombre de otro proyecto**](https://github.com/TU-USUARIO/otro-repo) — Descripción corta de una línea.
 
 ### Contacto
 
